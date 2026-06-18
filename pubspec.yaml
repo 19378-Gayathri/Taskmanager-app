@@ -1,0 +1,35 @@
+name: tide_app
+
+description: Tide Task Manager
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.0
+
+  provider: ^6.1.2
+
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

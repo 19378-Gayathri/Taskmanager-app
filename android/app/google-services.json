@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "912644126286",
+    "project_id": "tide-task-manager-c9eca",
+    "storage_bucket": "tide-task-manager-c9eca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912644126286:android:1cac7e0ea3e1dee5f9f51f",
+        "android_client_info": {
+          "package_name": "com.example.tide_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGFJtPoHo0Wu1XB26D_PsAkAMDLjz_Dr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912644126286:android:ae135164dcbb9de4f9f51f",
+        "android_client_info": {
+          "package_name": "com.taskmanager.tide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGFJtPoHo0Wu1XB26D_PsAkAMDLjz_Dr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
